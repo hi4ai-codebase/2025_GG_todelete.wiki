@@ -31,3 +31,18 @@ Bienvenido a la Wiki oficial del proyecto. Aquí encontrarás toda la informaci�
   "métodos": ["GET", "POST", "PUT", "DELETE"],
   "autenticación": "JWT"
 }
+
+### **Frontend (Web App) **
+Tecnologías: React.js + Bootstrap.
+
+URLs:
+
+Login: /login
+
+Dashboard: /dashboard
+
+## Planificación: Diagrama de Gantt
+
+![image](https://github.com/user-attachments/assets/9c498711-b857-4171-89f1-1069079de152)
+
+
