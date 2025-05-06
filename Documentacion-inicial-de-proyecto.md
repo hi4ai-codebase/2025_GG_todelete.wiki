@@ -1,5 +1,8 @@
 # 🚀 Documentación del Proyecto: **Sistema de Gestión de Tareas**  
 
+![image](https://github.com/user-attachments/assets/715724fb-1508-429a-b00e-ce2aa831cc9d)
+
+
 Bienvenido a la Wiki oficial del proyecto. Aquí encontrarás toda la información relevante sobre el desarrollo, equipo, arquitectura y planificación.  
 
 ---
@@ -44,5 +47,8 @@ Dashboard: /dashboard
 ## Planificación: Diagrama de Gantt
 
 ![image](https://github.com/user-attachments/assets/9c498711-b857-4171-89f1-1069079de152)
+
+![image](https://github.com/user-attachments/assets/a3c04822-e057-41a7-9a8d-df736c2fef84)
+
 
 
